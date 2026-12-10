@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>John Perrin P.Eng. – Resume</title>
+  <meta name="claude:search" content="A one-page online resume for a professional engineer, with work history, credentials and volunteering. Three on/off switches filter the detail bullets by Team Leadership, Business Results and Technical Achievement. Light blue page with company cards and logos, like a personal portfolio or CV site.">
+  <meta name="description" content="John Perrin P.Eng. – operations transformation, industrial AI and automation program leadership.">
+  <link rel="icon" href="img/faviconJohnPerrinPEng.png" sizes="32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/resume-data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead" id="masthead"></header>
+
+  <nav class="filters" aria-label="Filter details by topic">
+    <span class="filters-label">Show more detail on</span>
+    <div class="filters-switches" id="filters"></div>
+    <span class="filters-count" id="filters-count" aria-live="polite"></span>
+  </nav>
+
+  <main class="page">
+    <section class="intro" id="intro"></section>
+
+    <h2 class="bar">Professional Experience</h2>
+    <div id="work"></div>
+
+    <h2 class="bar">Credentials</h2>
+    <div class="simple-list" id="credentials"></div>
+
+    <h2 class="bar">Continuous Professional Development</h2>
+    <div class="simple-list" id="training"></div>
+
+    <h2 class="bar">Professional Memberships</h2>
+    <div class="simple-list" id="memberships"></div>
+
+    <h2 class="bar">Languages</h2>
+    <div class="simple-list" id="languages"></div>
+
+    <h2 class="bar">Volunteering</h2>
+    <div class="simple-list" id="volunteering"></div>
+
+    <h2 class="bar">Awards</h2>
+    <div class="simple-list" id="awards"></div>
+  </main>
+
+  <footer class="footer"><p id="copyright"></p></footer>
+</body>
+</html>
