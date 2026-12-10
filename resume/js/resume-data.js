@@ -396,7 +396,7 @@ window.RESUME = {
   ],
 
   credentials: [
-    { name: "Engineers & Geoscientists British Columbia", detail: "Professional Engineer", dates: "2025 to Present" },
+    { name: "Engineers & Geoscientists British Columbia", detail: "Professional Engineer", dates: "2025 to Present", logo: "img/logoEGBC.png" },
     { name: "Association of Professional Engineers and Geoscientists of Alberta", detail: "Professional Engineer, Life Member", dates: "2007 to Present", logo: "img/logoAPEGA.png" },
     { name: "Professional Engineers Ontario", detail: "Professional Engineer", dates: "2000 to Present", logo: "img/logoPEO.png" },
     { name: "University of Alberta", detail: "Bachelor of Science, Mechanical Engineering", dates: "1997", logo: "img/logoUniversityOfAlbertaEngineeringTranparent.png" },
