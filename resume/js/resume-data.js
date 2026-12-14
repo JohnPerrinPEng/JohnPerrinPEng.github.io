@@ -134,7 +134,6 @@ window.RESUME = {
           details: [
             { tags: "LT", text: "Led the technical team in uncovering client needs and delivering Cloud SCADA solutions worldwide." },
             { tags: "T", text: "Rolled out an equipment-agnostic, edge-to-cloud SCADA platform that unified real-time wellhead data in one cloud environment." },
-            { tags: "L", text: "Used an IT outage as the catalyst to relocate the implementation team and redesign delivery, improving responsiveness and team efficiency." },
             { tags: "T", text: "APEGA Responsible Member for Automation Engineering under Emerson Electric Canada's Permit to Practice." },
             { tags: "T", text: "Introduced Stack Overflow for Teams as the automation engineering knowledge repository." },
             { tags: "LT", text: "Ran the team's first formal training on the third-party polling engine." }
