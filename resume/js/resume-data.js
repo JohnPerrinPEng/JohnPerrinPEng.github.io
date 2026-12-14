@@ -250,7 +250,7 @@ window.RESUME = {
         {
           title: "Vice President, Sensornet North and South America", dates: "2008 to 2009",
           details: [
-            { tags: "LT", text: "As the sole employee in Western Canada, directed hands-on installation and support of instrumented completions, including a four-week installation campaign with the operating partner's crews." },
+            { tags: "LT", text: "As the sole employee in North and South America, directed hands-on installation and support of instrumented completions, including a four-week installation campaign with the operating partner's crews." },
             { tags: "B", text: "Created the regional strategic plan and budget, met sales targets every year and repaired client relationships damaged under previous management." },
             { tags: "T", text: "Developed and marketed novel conveyance techniques and analysis products for fibre-optic Distributed Temperature Sensing (DTS) in thermal, heavy oil and unconventional gas wells." },
             { tags: "B", text: "Exhibited at the Offshore Technology Conference (Houston) and SPE Rocky Mountain Technology Conference (Denver) in 2009." }
