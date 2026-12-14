@@ -369,7 +369,7 @@ window.RESUME = {
             { tags: "T", text: "Revised and published the CANDU 6 Fuel Channel Installation Manual." },
             { tags: "T", text: "Introduced CAE tools (SolidWorks, Pro/ENGINEER, ANSYS) to AECL Reactor Services." },
             { tags: "B", text: "Single point of contact on multiple Ontario Hydro emergency repair projects." },
-            { tags: "T", text: "Designed, fabricated and installed ASME Boiler & Pressure Vessel Code Section III components for emergency service work." },
+            { tags: "T", text: "Designed and fabricated ASME Boiler & Pressure Vessel Code Section III components for emergency service work, and advised on their installation." },
             { tags: "T", text: "Led design, procurement and fabrication for a nuclear fuel channel inspection system." }
           ]
         },
