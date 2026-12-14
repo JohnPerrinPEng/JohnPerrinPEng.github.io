@@ -19,10 +19,12 @@ window.RESUME = {
     summary:
       "Engineering and operations leader with 30+ years across mining, metals, pulp and paper, oil and gas, nuclear, utilities and aviation maintenance. I lead work that ends in results on site, not in a report: from the shop floor and control room to the C-suite. My recent work combines operations improvement with industrial AI deployment, commercial conversion and an AI-enabled program office.",
     strengths: [
+      "Commercializing & Deploying Industrial Innovation",
       "Operations Improvement & Work Management",
       "Industrial Automation, AI & SCADA",
       "Engagement Leadership: Shop Floor to C-Suite",
-      "Commercial Growth & Business Development"
+      "Commercial Growth & Business Development",
+      "Heavy Industry Sites: Upstream Oil & Gas, Mining & Metals"
     ],
     links: [
       { label: "LinkedIn", url: "https://www.linkedin.com/in/johnperrinpeng/", icon: "img/iconLinkedInTranparent.png" },
