@@ -40,7 +40,7 @@ window.RESUME = {
       dates: "2026 to Present",
       summary: "Lead customer programs that take RLTune, RLCore's AI control software, from pilot to subscription in live industrial plants.",
       achievements: [
-        "Stood up an agentic PMO in seven weeks, giving the CEO a single portfolio view and a governance rhythm.",
+        "Stood up an agentic Project Management Office in seven weeks, giving the CEO a single portfolio view and a governance rhythm.",
         "Created the subscription billing structure, wrote complex proposals built around each customer's needs, and converted pilots to subscriptions on that basis.",
         "Unblocked a stalled pulp-mill program by securing CIO/CISO security sign-off and running the Steering Committee that approved it."
       ],
