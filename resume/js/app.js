@@ -35,6 +35,11 @@
     links.append(li);
   });
   id.append(links);
+  if (R.basics.pdf) {
+    const dl = el("a", "pdf-button", "Download PDF resume");
+    dl.href = R.basics.pdf; dl.setAttribute("download", ""); dl.target = "_blank"; dl.rel = "noopener";
+    id.append(dl);
+  }
   const photoBox = el("div", "masthead-photo-box");
   photoBox.append(photo);
   mh.append(id, photoBox);
@@ -44,6 +49,16 @@
   intro.append(el("h2", "bar", "Profile"));
   intro.append(el("p", "tagline", R.basics.tagline));
   intro.append(el("p", "summary", R.basics.summary));
+  if (R.basics.highlights) {
+    const hl = el("ul", "highlights");
+    hl.setAttribute("aria-label", "Selected results");
+    R.basics.highlights.forEach(h => {
+      const li = el("li", "highlight");
+      li.append(el("span", "highlight-value", h.value), el("span", "highlight-text", h.text));
+      hl.append(li);
+    });
+    intro.append(el("h3", "highlights-title", "Selected results"), hl);
+  }
   const strengths = el("ul", "strengths");
   R.basics.strengths.forEach(s => strengths.append(el("li", null, s)));
   intro.append(strengths);

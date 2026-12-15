@@ -180,3 +180,38 @@ a:hover { text-decoration: underline; }
 
 .simple-row[hidden], .cpd-hint[hidden] { display: none; }
 .cpd-hint { font-style: italic; color: #555; margin: 6px 0 10px; }
+
+/* ---------- Selected results ---------- */
+.highlights-title { font-family: "Titillium Web", sans-serif; color: var(--accent-dark); margin: 14px 0 6px; font-size: 1.05rem; }
+.highlights { list-style: none; margin: 0 0 12px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.highlight { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--brand-blue); border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 2px; }
+.highlight-value { font-family: "Titillium Web", sans-serif; font-weight: 700; font-size: 1.45rem; line-height: 1.1; color: var(--brand-blue-dark); }
+.highlight-text { font-size: .9rem; color: var(--brand-gray); }
+@media (max-width: 900px) { .highlights { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .highlights { grid-template-columns: 1fr; } }
+
+/* ---------- PDF button ---------- */
+.pdf-button { align-self: flex-start; display: inline-block; padding: 6px 14px; border-radius: 6px; background: var(--accent-dark); color: #fff; font-weight: 500; font-size: .95rem; }
+.pdf-button:hover { background: var(--brand-blue-dark); color: #fff; text-decoration: none; }
+@media (max-width: 640px) { .pdf-button { align-self: center; } }
+
+/* ---------- Print: a clean resume ---------- */
+@media print {
+  @page { margin: 14mm 12mm; }
+  html, body { background: #fff !important; font-size: 10.5pt; }
+  .filters, .pdf-button, .cpd-hint, .filters-count { display: none !important; }
+  .masthead { background: #fff !important; border-bottom: 2px solid var(--accent-dark); padding: 0 0 6px; }
+  .masthead-photo-box { display: none; }
+  .masthead-links a { background: none !important; padding: 0 6px 0 0; color: var(--accent-dark); }
+  .company, .simple-list, .highlight { box-shadow: none !important; border-color: #ccc; }
+  .highlights { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .highlight-value { font-size: 1.15rem; }
+  a { color: inherit; }
+  .bar { background: none !important; color: var(--accent-dark) !important; border-bottom: 1px solid var(--accent-dark); }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+@media print {
+  .company, .simple-list { break-inside: auto !important; }
+  .company-head, .role-head, .highlight, .simple-row { break-inside: avoid; break-after: avoid-page; }
+  .company { margin-bottom: 8px; padding-top: 6px; padding-bottom: 6px; }
+}
