@@ -2,8 +2,8 @@
 (function () {
   const R = window.RESUME;
   const TOPICS = [
-    { key: "L", id: "lead", label: "Team Leadership" },
     { key: "B", id: "biz", label: "Business Results" },
+    { key: "L", id: "lead", label: "Team Leadership" },
     { key: "T", id: "tech", label: "Technical Achievement" }
   ];
 
