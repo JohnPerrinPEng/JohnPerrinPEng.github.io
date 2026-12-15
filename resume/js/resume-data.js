@@ -18,7 +18,7 @@ window.RESUME = {
     photo: "img/profile.jpg",
     pdf: "files/John-Perrin-PEng-Resume.pdf",
     summary:
-      "Engineering and operations leader with 30+ years across mining, metals, pulp and paper, oil and gas, nuclear, utilities and aviation maintenance. I lead work that ends in results on site, not in a report: from the shop floor and control room to the C-suite. My recent work combines operations improvement with industrial AI deployment, commercial conversion and an AI-enabled program office.",
+      "Engineering and operations leader with 30+ years across mining, metals, pulp and paper, oil and gas, nuclear, utilities and aviation maintenance. I lead change from the shop floor and control room to the C-suite, and stay until the results show up on site. My recent work combines operations improvement with industrial AI deployment, commercial conversion and an AI-enabled program office.",
     highlights: [
       { value: "7 weeks", text: "to stand up an agentic Project Management Office at RLCore" },
       { value: "USD 8.3M", text: "of benefits identified against a USD 54.9M maintenance budget at a US gold mine" },
