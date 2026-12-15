@@ -100,7 +100,7 @@ window.RESUME = {
           { tags: "T", text: "At the gold mine, did boots-on-the-ground observation and analysis of CAT equipment routine maintenance and planned component repair, then made transformative recommendations." },
           { tags: "LT", text: "Implemented the airline's Maintenance Management Operating System." },
           { tags: "L", text: "Co-created and implemented a leadership enhancement, application and development program with the airline." },
-          { tags: "LT", text: "Co-developed a mobile training delivery and competency-tracking app for union member users in the airline's heavy-maintenance division, and coached more than 300 maintenance staff to sustain the change." },
+          { tags: "LT", text: "Co-developed a mobile training delivery and competency-tracking app for union member users in the airline's maintenance division, and coached more than 300 maintenance staff to sustain the change." },
           { tags: "LT", text: "Implemented a maintenance work management program at a Canadian aluminum smelter and power generation operation, adding governance, planning maturity and frontline coaching; reliability KPIs improved 18%." },
           { tags: "L", text: "Embedded on site for nearly a year with client teams at a South Carolina gold mine and a British Columbia aluminum smelter." },
           { tags: "B", text: "At the grain terminal, found a CAD 3.67 per tonne improvement against current cost of CAD 8.38 per tonne." },
