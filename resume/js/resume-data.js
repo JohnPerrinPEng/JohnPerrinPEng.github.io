@@ -100,7 +100,7 @@ window.RESUME = {
           { tags: "T", text: "At the gold mine, did boots-on-the-ground observation and analysis of CAT equipment routine maintenance and planned component repair, then made transformative recommendations." },
           { tags: "LT", text: "Implemented the airline's Maintenance Management Operating System." },
           { tags: "L", text: "Co-created and implemented a leadership enhancement, application and development program with the airline." },
-          { tags: "LT", text: "Co-developed a mobile training delivery and competency-tracking app for the airline's heavy-maintenance division, and coached more than 300 maintenance staff to sustain the change." },
+          { tags: "LT", text: "Co-developed a mobile training delivery and competency-tracking app for union member users in the airline's heavy-maintenance division, and coached more than 300 maintenance staff to sustain the change." },
           { tags: "LT", text: "Implemented a maintenance work management program at a Canadian aluminum smelter and power generation operation, adding governance, planning maturity and frontline coaching; reliability KPIs improved 18%." },
           { tags: "L", text: "Embedded on site for nearly a year with client teams at a South Carolina gold mine and a British Columbia aluminum smelter." },
           { tags: "B", text: "At the grain terminal, found a CAD 3.67 per tonne improvement against current cost of CAD 8.38 per tonne." },
@@ -115,7 +115,7 @@ window.RESUME = {
       achievements: [
         "Grew the named pursuit funnel 6x in 12 months, to an estimated USD 25M of total contract value.",
         "Delivered across-the-board KPI gains in automation engineering sales, implementation and support through a \"Perfect Execution\" program.",
-        "Integrated Emerson's best-cost engineering center in Pune, India into the North American team, a move previously considered impractical."
+        "Integrated Emerson's Best-Cost engineering centre in Pune, India into the North American team, a move previously considered impractical."
       ],
       roles: [
         {
@@ -184,7 +184,6 @@ window.RESUME = {
           { tags: "B", text: "Streamlined sales and business development reporting so client-facing staff spent more time with clients, giving reliable revenue forecasts." },
           { tags: "B", text: "Introduced Lean principles to the evaluation of new business opportunities." },
           { tags: "T", text: "Guided the design of a 15,000 psi, H2S-resistant test apparatus for the partnership." },
-          { tags: "T", text: "Worked with a partner to apply medical CT imaging to the texture and fractures of subsurface samples." },
           { tags: "LT", text: "Improved QHSSE KPIs and COR audit performance." },
           { tags: "T", text: "Led the engineering of new techniques and equipment for the Lean Gas Cycling partnership." },
           { tags: "B", text: "Implemented project reporting to support SR&ED and other national and provincial innovation grant and tax-credit program submissions." }
