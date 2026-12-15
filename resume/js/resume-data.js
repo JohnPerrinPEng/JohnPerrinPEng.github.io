@@ -178,7 +178,7 @@ window.RESUME = {
       dates: "2017 to 2018",
       summary: "Recruited to turn around a technically strong but loss-making 50-person laboratory and subsurface consulting business (geoscience, fluid PVT and special core analysis). Reset the culture around accountability, rebuilt revenue and cost discipline on oilfield service fundamentals, and opened a new client-funded line of work to return the business to profitability.",
       achievements: [
-        "Doubled monthly revenue in 15 months and returned the product line to positive monthly EBITDA through revenue growth and variable-cost control.",
+        "Doubled monthly revenue in 14 months and returned the product line to positive monthly EBITDA through revenue growth and variable-cost control.",
         "Created and led a 10-company, $3M Lean Gas Cycling joint industry R&D project funded by producers, who also supplied proprietary samples.",
         "Took the lab from one of the worst COR safety-management audit scores in Weatherford Canada to third best."
       ],
