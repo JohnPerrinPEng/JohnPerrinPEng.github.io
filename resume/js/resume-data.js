@@ -58,18 +58,16 @@ window.RESUME = {
         details: [
           { tags: "L", text: "Grew from onboarding to owning the full delivery portfolio in seven weeks: all water deployments, an international OEM partner program, a copper-mine SAG mill deployment and a US wastewater district." },
           { tags: "LT", text: "Codified reusable AI skills (file naming, revision control, pre-reads, issue filing) that colleagues now use." },
-          { tags: "T", text: "Found a monitoring bottleneck of up to 30 minutes per site with no outbound telemetry, and proposed outbound telemetry and a red/amber/green status dashboard." },
           { tags: "T", text: "Wrote the customer-facing RLTune Deployment Architecture & Network Requirements and a deployment stack map; named the RLTune Runtime Environment (RTE)." },
           { tags: "B", text: "Led new business pursuits and kick-offs: a US wastewater district, OEM partner sites in Egypt and Colombia, a copper-mine SAG mill deployment and a 12-week membrane-plant pilot." },
           { tags: "B", text: "Implemented project reporting to support SR&ED and other national and provincial innovation grant and tax-credit program submissions." },
           { tags: "LB", text: "Implemented milestone-based pilot pricing that defines success in measurable terms agreed with customers and delivery teams, standardizing phases across complex deployments so pilots finish on time with agreed results." },
           { tags: "B", text: "Audited a client contract, corrected an unworkable billing schedule and recovered unpaid invoices." },
-          { tags: "LT", text: "Built a results-driven Engagement Operating System spanning pre-sales, project deployment and sustained subscriptions, with governance that keeps results on track. Proposed the Delivery vs. Solutions organization split." },
-          { tags: "L", text: "Led the succession handover of a departing senior engineer, with a named owner for every site before his last day." },
+          { tags: "LT", text: "Built a results-driven Engagement Operating System spanning pre-sales, project deployment and sustained subscriptions, with governance that keeps results on track." },
           { tags: "L", text: "Became the single filter between customers and engineering, cutting reactive work for the software team." },
           { tags: "L", text: "Set up weekly customer governance for new deployments and led kick-off preparation for a US wastewater district." },
           { tags: "LT", text: "Ran and recorded internal \"What is the Agent\" product training sessions for the team." },
-          { tags: "T", text: "Integrated and configured a chlorine-dosing AI agent at a municipal water utility; upgraded site software, fixed a tag-browse fault and ran the RLTune installer in a personal Docker sandbox." }
+          { tags: "T", text: "Integrated and configured a chlorine-dosing AI agent at a municipal water utility; upgraded site software and fixed a tag-browse fault." }
         ]
       }]
     },
