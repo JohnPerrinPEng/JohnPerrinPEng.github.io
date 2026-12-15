@@ -160,20 +160,6 @@ window.RESUME = {
       ]
     },
     {
-      company: "DIKUW Inc.", location: "Canada", logo: "img/logoDIKUWTransparent.png",
-      dates: "2019 to Present",
-      summary: "Founded a consultancy built on three strengths: team leadership that coaches technical teams past their barriers to success, a focus on business results that ties technical work to commercial outcomes, and technical achievement grounded in engineering fundamentals to assess, recommend and implement the best solution.",
-      achievements: [
-        "Coached CEDA's newly founded Technical Centre of Excellence using DIKUW's Comprehensive Framework for Field Operations Project Management."
-      ],
-      roles: [{
-        title: "Founder", dates: "2019 to Present",
-        details: [
-          { tags: "B", text: "CEDA engagement, Edmonton (2019): advised on deploying technical resources for successful commercial outcomes." }
-        ]
-      }]
-    },
-    {
       company: "Weatherford (now AGAT - Energy, Resources & Renewables)", location: "Calgary", logo: "img/logoWeatherfordTransparent.png", url: "https://agatlabs.com/industries/energy-resources-renewables/",
       dates: "2017 to 2018",
       summary: "Recruited to turn around a technically strong but loss-making 50-person laboratory and subsurface consulting business (geoscience, fluid PVT and special core analysis). Reset the culture around accountability, rebuilt revenue and cost discipline on oilfield service fundamentals, and opened a new client-funded line of work to return the business to profitability.",
