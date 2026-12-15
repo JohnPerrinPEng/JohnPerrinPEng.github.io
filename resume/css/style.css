@@ -177,3 +177,6 @@ a:hover { text-decoration: underline; }
   body { background: #fff; }
   .company, .simple-list { break-inside: avoid; }
 }
+
+.simple-row[hidden], .cpd-hint[hidden] { display: none; }
+.cpd-hint { font-style: italic; color: #555; margin: 6px 0 10px; }

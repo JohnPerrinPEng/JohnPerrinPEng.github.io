@@ -109,7 +109,8 @@
   function simpleList(targetId, rows) {
     const box = document.getElementById(targetId);
     rows.forEach(r => {
-      const row = el("div", "simple-row");
+      const row = el("div", r.tags ? "simple-row item cpd" : "simple-row");
+      if (r.tags) row.dataset.tags = r.tags;
       const txt = el("div", "simple-text");
       txt.append(el("strong", null, r.name), el("span", null, r.detail));
       row.append(txt);
@@ -126,13 +127,15 @@
   }
   simpleList("credentials", R.credentials);
   simpleList("training", R.training);
+  const cpdHint = el("p", "cpd-hint", "Turn on a switch above to see the industry training courses for that topic (" + R.training.length + " courses in all).");
+  document.getElementById("training").before(cpdHint);
   simpleList("memberships", R.memberships);
   simpleList("languages", R.languages);
   simpleList("volunteering", R.volunteering);
   simpleList("awards", R.awards);
 
   // ---------- Topic switches ----------
-  const state = { L: false, B: false, T: false };
+  const state = { L: false, B: true, T: false };
   const filters = document.getElementById("filters");
   const count = document.getElementById("filters-count");
   const allItems = Array.from(document.querySelectorAll(".item"));
@@ -141,7 +144,7 @@
     const lab = el("label", "switch switch-" + t.id);
     const input = el("input");
     input.type = "checkbox";
-    input.checked = false;
+    input.checked = state[t.key];
     input.setAttribute("role", "switch");
     input.addEventListener("change", () => { state[t.key] = input.checked; apply(); });
     const track = el("span", "switch-track");
@@ -165,7 +168,11 @@
     document.querySelectorAll(".items").forEach(ul => {
       ul.hidden = !ul.querySelector(".item:not([hidden])");
     });
-    count.textContent = shown + " of " + allItems.length + " additional details shown";
+    const cpd = allItems.filter(li => li.classList.contains("cpd"));
+    const cpdShown = cpd.filter(li => !li.hidden).length;
+    const det = allItems.length - cpd.length;
+    cpdHint.hidden = cpdShown > 0;
+    count.textContent = (shown - cpdShown) + " of " + det + " additional details and " + cpdShown + " of " + cpd.length + " training courses shown";
   }
   apply();
 
