@@ -23,7 +23,7 @@ window.RESUME = {
       { value: "7 weeks", text: "to stand up an agentic Project Management Office at RLCore" },
       { value: "USD 8.3M", text: "of benefits identified against a USD 54.9M maintenance budget at a US gold mine" },
       { value: "2×", text: "monthly revenue at Weatherford Labs, back to positive EBITDA" },
-      { value: "3×", text: "Sensornet revenue in the Americas, from EBITDA-negative to cash-flow positive" },
+      { value: "3×", text: "annual Sensornet revenue in the Americas, turning a loss-making region cash-flow positive" },
       { value: "6×", text: "Emerson IoT SaaS pursuit funnel in 12 months, to USD 25M" },
       { value: "Zero", text: "Lost Time Injuries while rebuilding Weir Motion Metrics' global safety program" }
     ],
