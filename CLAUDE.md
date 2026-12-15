@@ -1,6 +1,8 @@
 # JohnPerrinPEng.github.io
 
-Static personal resume / P.Eng. profile site served by GitHub Pages at https://johnperrinpeng.github.io/. Content in `content/` and `resume.json`; styles in `css/`. Work history appears in both `resume.json` and `script.js`; keep them in sync.
+Static interactive resume served by GitHub Pages at https://johnperrinpeng.github.io/resume/. The site root has no page on purpose (it returns 404); `.nojekyll` keeps GitHub from rendering README.md there.
 
-- Preview: `py -m http.server 8000`, then open http://localhost:8000. No build/test.
+- Resume content is in `resume/js/resume-data.js`; rendering and the three topic switches in `resume/js/app.js`; styles in `resume/css/style.css`.
+- Bump the `?v=` query on the asset links in `resume/index.html` after changes so browsers pick up new files.
+- Preview: `py -m http.server 8000` from the repo root, then open http://localhost:8000/resume/. No build/test.
 - Publishing: push to `main`; GitHub Pages rebuilds automatically.
