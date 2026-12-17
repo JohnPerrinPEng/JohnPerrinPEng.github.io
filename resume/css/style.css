@@ -241,3 +241,5 @@ a:hover { text-decoration: underline; }
 .role-place::before { content: "· "; }
 .simple-list.oneline .simple-text { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 0 6px; }
 .simple-list.oneline .simple-text span::before { content: "· "; }
+.strengths, .strengths[class] { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; max-width: 760px; margin-left: auto; margin-right: auto; }
+@media (max-width: 640px) { .strengths { font-size: .85rem; gap: 6px 12px; } }
