@@ -413,13 +413,37 @@ window.RESUME = {
   ],
 
   competitiveGolf: [
-    { name: "University Golf Club", detail: "Vancouver Golf Tour: UGC Amateur Championship, Meadow Gardens Open, Odlum Brown Vancouver Open, RCC Amateur", dates: "2025" },
-    { name: "Alberta Golf (Public Member)", detail: "Alberta Men's Mid-Master Championship, CGA City Medalist, Calgary City Amateur", dates: "2021" },
-    { name: "Pinebrook Golf & Country Club", detail: "Alberta Open Qualifiers (Serenity, Coloniale), Alberta Golf Tour Edmonton and Calgary Premier Opens, CGA City Medalist, Calgary City Amateur", dates: "2020" },
-    { name: "Silver Springs Golf & Country Club", detail: "Alberta Open Championship (Trestle Creek), Calgary City Amateur", dates: "2019" },
-    { name: "Bearspaw Country Club", detail: "Alberta Men's Mid-Amateur Championship, Alberta Men's Amateur Qualifier (Central), Calgary City Amateur", dates: "2018" },
-    { name: "Bearspaw Country Club", detail: "Alberta Men's Amateur Qualifier (Central), Calgary City Amateur", dates: "2017" },
-    { name: "Bearspaw Country Club", detail: "Alberta Men's Mid-Amateur Championship, Alberta Men's Amateur Qualifier (Calgary), Calgary City Amateur", dates: "2016" }
+    { group: "Vancouver Golf Tour", rows: [
+      { name: "RCC Amateur Invitational", detail: "Richmond Country Club", dates: "Sep 2025" },
+      { name: "Odlum Brown Vancouver Open", detail: "McCleery, Langara and Fraserview", dates: "Aug 2025" },
+      { name: "Meadow Gardens Open", detail: "Meadow Gardens Golf Club", dates: "Jul 2025" },
+      { name: "UGC Amateur Championship", detail: "University Golf Club", dates: "Jun 2025" }
+    ] },
+    { group: "Alberta Golf", rows: [
+      { name: "Alberta Men's Mid-Master Championship", detail: "The Canal at Delacour Golf Club", dates: "Sep 2021" },
+      { name: "Alberta Open Qualifier", detail: "Coloniale Golf Club", dates: "Jun 2020" },
+      { name: "Alberta Open Qualifier", detail: "Serenity Golf Club", dates: "Jun 2020" },
+      { name: "Alberta Open Championship", detail: "Trestle Creek Golf Resort", dates: "Jun 2019" },
+      { name: "Alberta Men's Mid-Amateur Championship", detail: "Glendale Golf & Country Club", dates: "Jun 2018" },
+      { name: "Alberta Men's Amateur Qualifier (Central)", detail: "Olds Golf Club", dates: "May 2018" },
+      { name: "Alberta Men's Amateur Qualifier (Central)", detail: "Olds Golf Club", dates: "Jun 2017" },
+      { name: "Alberta Men's Mid-Amateur Championship", detail: "Ponoka Golf Club", dates: "Jun 2016" },
+      { name: "Alberta Men's Amateur Qualifier (Calgary)", detail: "Silver Springs Golf & Country Club", dates: "Jun 2016" }
+    ] },
+    { group: "Calgary Golf Association", rows: [
+      { name: "104th Calgary City Amateur", detail: "Highwood Golf & Country Club and Strathmore", dates: "Aug 2021" },
+      { name: "CGA City Medalist", detail: "River's Edge Golf Club", dates: "Jul 2021" },
+      { name: "103rd Calgary City Amateur", detail: "Highwood Golf & Country Club", dates: "Aug 2020" },
+      { name: "CGA City Medalist", detail: "Valley Ridge Golf Club", dates: "Jul 2020" },
+      { name: "102nd Calgary City Amateur", detail: "Inglewood Golf & Curling Club", dates: "Aug 2019" },
+      { name: "101st Calgary City Amateur", detail: "Elbow Springs Golf Club", dates: "Aug 2018" },
+      { name: "100th Calgary City Amateur", detail: "Turner Valley Golf Club", dates: "Aug 2017" },
+      { name: "99th Calgary City Amateur", detail: "Collicutt Siding Golf Club", dates: "Aug 2016" }
+    ] },
+    { group: "Alberta Golf Tour", rows: [
+      { name: "Gramblicka Calgary Premier Open", detail: "Priddis Greens Golf & Country Club", dates: "Aug 2020" },
+      { name: "Edmonton Premier Open", detail: "Blackhawk Golf Club", dates: "Jul 2020" }
+    ] }
   ],
 
   training: [

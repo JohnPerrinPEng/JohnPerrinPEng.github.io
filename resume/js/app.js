@@ -148,7 +148,15 @@
   simpleList("languages", R.languages);
   simpleList("volunteering", R.volunteering);
   if (R.golf) simpleList("golf", R.golf);
-  if (R.competitiveGolf) simpleList("competitive-golf", R.competitiveGolf);
+  if (R.competitiveGolf) {
+    const cg = document.getElementById("competitive-golf");
+    R.competitiveGolf.forEach((g, i) => {
+      const id = "competitive-golf-" + i;
+      cg.append(el("h4", "golf-group", g.group));
+      const list = el("div", "simple-list"); list.id = id; cg.append(list);
+      simpleList(id, g.rows);
+    });
+  }
   simpleList("awards", R.awards);
 
   // ---------- Topic switches ----------
