@@ -402,7 +402,8 @@ window.RESUME = {
     { name: "Big Brothers and Big Sisters of Calgary & Area", detail: "Big Brother", dates: "2008 to 2013", logo: "img/logoBBBSCalgary.png" },
     { name: "GeoConvention Partnership", detail: "2015 Session Co-Chair: New Ideas in Western Canadian Resource Plays", dates: "2014 to 2015", logo: "img/logoGeoConventionPartnershipTransparent.png" },
     { name: "University Golf Club", detail: "Non-Equity Member · Vancouver · Vancouver Golf Tour: Meadow Gardens Open, Odlum Brown Vancouver Open (2025)", dates: "2024 to 2025" },
-    { name: "Pinebrook Golf & Country Club", detail: "Annual Member · Calgary · Alberta Golf Men's Mid-Master Championship, Calgary City Amateur (2021)", dates: "2020 to 2021" },
+    { name: "Alberta Golf", detail: "Public Member · Men's Mid-Master Championship, Calgary City Amateur (2021); Men's Mid-Amateur Calgary Region Qualifier (2022)", dates: "2021 to 2022" },
+    { name: "Pinebrook Golf & Country Club", detail: "Annual Member · Calgary", dates: "2020" },
     { name: "Silver Springs Golf & Country Club", detail: "Annual Member · Calgary · Calgary City Amateur (2019)", dates: "2019" },
     { name: "Bearspaw Country Club", detail: "Equity Member · Calgary", dates: "2014 to 2018" },
     { name: "Lynx Ridge Golf Club", detail: "Annual Member · Calgary", dates: "2010 to 2014" }
