@@ -239,3 +239,5 @@ a:hover { text-decoration: underline; }
 .role-head { gap: 2px 8px; }
 .role-title { flex: 0 1 auto; }
 .role-place::before { content: "· "; }
+.simple-list.oneline .simple-text { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 0 6px; }
+.simple-list.oneline .simple-text span::before { content: "· "; }
