@@ -482,6 +482,6 @@ window.RESUME = {
 
   awards: [
     { name: "Pathfinder Award", detail: "Scouts Canada and the Governor General of Canada" },
-    { name: "Man of the Year", detail: "Canadian Progress Club – Calgary Downtown" }
+    { name: "Man of the Year", detail: "Canadian Progress Club – Calgary Downtown", logo: "img/logoCanadianProgressClub.png" }
   ]
 };
