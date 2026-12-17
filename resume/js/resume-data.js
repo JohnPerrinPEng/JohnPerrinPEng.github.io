@@ -414,7 +414,6 @@ window.RESUME = {
 
   competitiveGolf: [
     { name: "University Golf Club", detail: "Vancouver Golf Tour: UGC Amateur Championship, Meadow Gardens Open, Odlum Brown Vancouver Open, RCC Amateur", dates: "2025" },
-    { name: "Alberta Golf (Public Member)", detail: "Alberta Men's Mid-Amateur Calgary Region Qualifier", dates: "2022" },
     { name: "Alberta Golf (Public Member)", detail: "Alberta Men's Mid-Master Championship, CGA City Medalist, Calgary City Amateur", dates: "2021" },
     { name: "Pinebrook Golf & Country Club", detail: "Alberta Open Qualifiers (Serenity, Coloniale), Alberta Golf Tour Edmonton and Calgary Premier Opens, CGA City Medalist, Calgary City Amateur", dates: "2020" },
     { name: "Silver Springs Golf & Country Club", detail: "Alberta Open Championship (Trestle Creek), Calgary City Amateur", dates: "2019" },
