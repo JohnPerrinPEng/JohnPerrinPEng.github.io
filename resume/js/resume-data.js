@@ -494,7 +494,7 @@ window.RESUME = {
   memberships: [
     { name: "Society of Petroleum Engineers", detail: "Member", dates: "2000 to 2002, 2007 to 2019", logo: "img/logoSPE.png" },
     { name: "Society of Petrophysicists and Well Log Analysts", detail: "Member", dates: "2005 to 2011", logo: "img/logoSPWLA.png" },
-    { name: "Canadian Well Logging Society", detail: "Member", dates: "2004 to 2011" },
+    { name: "Canadian Well Logging Society", detail: "Member", dates: "2004 to 2011", logo: "img/logoCWLS.png" },
     { name: "American Society of Mechanical Engineers", detail: "Associate Member", dates: "2000 to 2011", logo: "img/logoASME.png" }
   ],
 
