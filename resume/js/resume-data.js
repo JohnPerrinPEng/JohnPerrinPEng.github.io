@@ -404,11 +404,11 @@ window.RESUME = {
   ],
 
   golf: [
-    { name: "University Golf Club", detail: "Non-Equity Member · Vancouver · Vancouver Golf Tour: Meadow Gardens Open, Odlum Brown Vancouver Open (2025)", dates: "2024 to 2025" },
-    { name: "Alberta Golf", detail: "Public Member · Men's Mid-Master Championship, Calgary City Amateur (2021); Men's Mid-Amateur Calgary Region Qualifier (2022)", dates: "2021 to 2022" },
-    { name: "Pinebrook Golf & Country Club", detail: "Annual Member · Calgary", dates: "2020" },
-    { name: "Silver Springs Golf & Country Club", detail: "Annual Member · Calgary · Calgary City Amateur (2019)", dates: "2019" },
-    { name: "Bearspaw Country Club", detail: "Equity Member · Calgary", dates: "2014 to 2018" },
+    { name: "University Golf Club", detail: "Non-Equity Member · Vancouver · Vancouver Golf Tour (2025): UGC Amateur Championship, Meadow Gardens Open, Odlum Brown Vancouver Open, RCC Amateur", dates: "2024 to Present" },
+    { name: "Alberta Golf", detail: "Public Member · Men's Mid-Master Championship, CGA City Medalist, Calgary City Amateur (2021); Men's Mid-Amateur Calgary Region Qualifier (2022)", dates: "2021 to 2022" },
+    { name: "Pinebrook Golf & Country Club", detail: "Annual Member · Calgary · Alberta Open Qualifier, Coloniale (2020)", dates: "2020" },
+    { name: "Silver Springs Golf & Country Club", detail: "Annual Member · Calgary · Alberta Men's Amateur Qualifier, Elbow Springs; Alberta Open Qualifier, Carstairs; Alberta Open Championship, Trestle Creek; Calgary City Amateur (2019)", dates: "2019" },
+    { name: "Bearspaw Country Club", detail: "Equity Member · Calgary · Alberta Mid-Amateur Championship (2018)", dates: "2014 to 2018" },
     { name: "Lynx Ridge Golf Club", detail: "Annual Member · Calgary", dates: "2010 to 2014" }
   ],
 
