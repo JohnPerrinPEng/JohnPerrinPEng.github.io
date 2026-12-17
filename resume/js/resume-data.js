@@ -398,18 +398,18 @@ window.RESUME = {
   volunteering: [
     { name: "Greater Vancouver Floating Home Co-op (at Spruce Harbour Marina)", detail: "Secretary", dates: "2024 to 2026", logo: "img/logoSpruceHarbour.svg" },
     { name: "Engineers Canada", detail: "Member of Autonomous Systems Advisory Group", dates: "2020 to 2021", logo: "img/logoEngineersCanada.png" },
-    { name: "Canadian Progress Club – Calgary Downtown Chapter", detail: "Board member: President, Vice President, House Chair and Dogie Do Rodeo Sponsorship Chair; Man of the Year", dates: "2006 to 2011", logo: "img/logoCanadianProgressClub.png" },
+    { name: "Canadian Progress Club – Calgary Downtown Chapter", detail: "Board member: President, Vice President, House Chair and Dogie Do Rodeo Sponsorship Chair; Man of the Year", dates: "2006 to 2011", logo: "img/logoCanadianProgressClubMark.png", logoSize: "lg" },
     { name: "Big Brothers and Big Sisters of Calgary & Area", detail: "Big Brother", dates: "2008 to 2013", logo: "img/logoBBBSCalgary.png" },
     { name: "GeoConvention Partnership", detail: "2015 Session Co-Chair: New Ideas in Western Canadian Resource Plays", dates: "2014 to 2015", logo: "img/logoGeoConventionPartnershipTransparent.png" }
   ],
 
   golf: [
-    { name: "University Golf Club", detail: "Non-Equity Member · Vancouver", dates: "2024 to Present" },
-    { name: "Alberta Golf", detail: "Public Member", dates: "2021 to 2022" },
-    { name: "Pinebrook Golf & Country Club", detail: "Annual Member · Calgary", dates: "2020" },
-    { name: "Silver Springs Golf & Country Club", detail: "Annual Member · Calgary", dates: "2019" },
+    { name: "University Golf Club", detail: "Non-Equity Member · Vancouver", dates: "2024 to Present", logo: "img/logoUniversityGolfClub.png" },
+    { name: "Alberta Golf", detail: "Public Member", dates: "2021 to 2022", logo: "img/logoAlbertaGolf.png" },
+    { name: "Pinebrook Golf & Country Club", detail: "Annual Member · Calgary", dates: "2020", logo: "img/logoPinebrook.png" },
+    { name: "Silver Springs Golf & Country Club", detail: "Annual Member · Calgary", dates: "2019", logo: "img/logoSilverSprings.png" },
     { name: "Bearspaw Country Club", detail: "Equity Member · Calgary", dates: "2014 to 2018" },
-    { name: "Lynx Ridge Golf Club", detail: "Annual Member · Calgary", dates: "2010 to 2014" }
+    { name: "Lynx Ridge Golf Club", detail: "Annual Member · Calgary", dates: "2010 to 2014", logo: "img/logoLynxRidge.png" }
   ],
 
   competitiveGolf: [
@@ -506,6 +506,6 @@ window.RESUME = {
 
   awards: [
     { name: "Pathfinder Award", detail: "Scouts Canada and the Governor General of Canada", logo: "img/logoScoutsCanada.png" },
-    { name: "Man of the Year", detail: "Canadian Progress Club – Calgary Downtown", logo: "img/logoCanadianProgressClub.png" }
+    { name: "Man of the Year", detail: "Canadian Progress Club – Calgary Downtown", logo: "img/logoCanadianProgressClubMark.png", logoSize: "lg" }
   ]
 };
