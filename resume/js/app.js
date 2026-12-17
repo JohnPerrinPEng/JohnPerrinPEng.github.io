@@ -148,6 +148,7 @@
   simpleList("languages", R.languages);
   simpleList("volunteering", R.volunteering);
   if (R.golf) simpleList("golf", R.golf);
+  if (R.competitiveGolf) simpleList("competitive-golf", R.competitiveGolf);
   simpleList("awards", R.awards);
 
   // ---------- Topic switches ----------
