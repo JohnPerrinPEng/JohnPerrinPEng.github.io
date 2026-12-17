@@ -400,7 +400,11 @@ window.RESUME = {
     { name: "Engineers Canada", detail: "Member of Autonomous Systems Advisory Group", dates: "2020 to 2021", logo: "img/logoEngineersCanada.png" },
     { name: "Canadian Progress Club – Calgary Downtown Chapter", detail: "Board member: President, Vice President, House Chair and Dogie Do Rodeo Sponsorship Chair; Man of the Year", dates: "2006 to 2011", logo: "img/logoCanadianProgressClub.png" },
     { name: "Big Brothers and Big Sisters of Calgary & Area", detail: "Big Brother", dates: "2008 to 2013", logo: "img/logoBBBSCalgary.png" },
-    { name: "GeoConvention Partnership", detail: "2015 Session Co-Chair: New Ideas in Western Canadian Resource Plays", dates: "2014 to 2015", logo: "img/logoGeoConventionPartnershipTransparent.png" }
+    { name: "GeoConvention Partnership", detail: "2015 Session Co-Chair: New Ideas in Western Canadian Resource Plays", dates: "2014 to 2015", logo: "img/logoGeoConventionPartnershipTransparent.png" },
+    { name: "Pinebrook Golf & Country Club", detail: "Annual Member · Calgary", dates: "2020" },
+    { name: "Silver Springs Golf & Country Club", detail: "Annual Member · Calgary", dates: "2019" },
+    { name: "Bearspaw Country Club", detail: "Equity Member · Calgary", dates: "2014 to 2018" },
+    { name: "Lynx Ridge Golf Club", detail: "Annual Member · Calgary", dates: "2010 to 2014" }
   ],
 
   training: [
