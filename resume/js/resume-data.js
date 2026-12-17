@@ -408,7 +408,7 @@ window.RESUME = {
     { name: "Alberta Golf", detail: "Public Member", dates: "2021 to 2022", logo: "img/logoAlbertaGolf.png" },
     { name: "Pinebrook Golf & Country Club", detail: "Annual Member · Calgary", dates: "2020", logo: "img/logoPinebrook.png" },
     { name: "Silver Springs Golf & Country Club", detail: "Annual Member · Calgary", dates: "2019", logo: "img/logoSilverSprings.png" },
-    { name: "Bearspaw Country Club", detail: "Equity Member · Calgary", dates: "2014 to 2018" },
+    { name: "Bearspaw Country Club", detail: "Equity Member · Calgary", dates: "2014 to 2018", logo: "img/logoBearspawMark.png", logoSize: "lg" },
     { name: "Lynx Ridge Golf Club", detail: "Annual Member · Calgary", dates: "2010 to 2014", logo: "img/logoLynxRidge.png" }
   ],
 
