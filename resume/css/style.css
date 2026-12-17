@@ -215,3 +215,6 @@ a:hover { text-decoration: underline; }
   .company-head, .role-head, .highlight, .simple-row { break-inside: avoid; break-after: avoid-page; }
   .company { margin-bottom: 8px; padding-top: 6px; padding-bottom: 6px; }
 }
+
+/* ---------- Subsection heading ---------- */
+.subhead { font-family: "Titillium Web", sans-serif; font-size: 1.05rem; color: var(--accent-dark); margin: 14px 0 6px; padding-bottom: 3px; border-bottom: 1px solid var(--line); }
