@@ -207,3 +207,19 @@
   document.getElementById("copyright").textContent =
     "Copyright © " + new Date().getFullYear() + " John Perrin P.Eng.";
 })();
+
+// Give every logo the same visual weight: equal area, capped at 40px high and 110px wide.
+(function () {
+  const AREA = 1500, MAXH = 40, MAXW = 110;
+  function size(img) {
+    if (!img.naturalWidth) return;
+    const a = img.naturalWidth / img.naturalHeight;
+    let h = Math.sqrt(AREA / a), w = a * h;
+    if (h > MAXH) { h = MAXH; w = a * h; }
+    if (w > MAXW) { w = MAXW; h = w / a; }
+    img.style.width = Math.round(w) + "px"; img.style.height = Math.round(h) + "px";
+  }
+  document.querySelectorAll("img.company-logo, img.simple-logo").forEach(img => {
+    if (img.complete) size(img); else img.addEventListener("load", () => size(img));
+  });
+})();
