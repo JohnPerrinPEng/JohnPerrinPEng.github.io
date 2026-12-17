@@ -153,7 +153,7 @@
     R.competitiveGolf.forEach((g, i) => {
       const id = "competitive-golf-" + i;
       cg.append(el("h4", "golf-group", g.group));
-      const list = el("div", "simple-list"); list.id = id; cg.append(list);
+      const list = el("div", "simple-list compact"); list.id = id; cg.append(list);
       simpleList(id, g.rows);
     });
   }

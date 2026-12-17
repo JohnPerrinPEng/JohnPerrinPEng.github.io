@@ -220,3 +220,14 @@ a:hover { text-decoration: underline; }
 .subhead { font-family: "Titillium Web", sans-serif; font-size: 1.05rem; color: var(--accent-dark); margin: 14px 0 6px; padding-bottom: 3px; border-bottom: 1px solid var(--line); }
 
 .golf-group { font-family: "Titillium Web", sans-serif; font-size: .95rem; color: var(--brand-gray); margin: 10px 0 4px 2px; text-transform: none; }
+.simple-list.compact { padding: 2px 14px; }
+.simple-list.compact .simple-row { padding: 3px 0; gap: 10px; }
+.simple-list.compact .simple-logo { display: none; }
+.simple-list.compact .simple-text { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 6px; flex: 1; min-width: 0; }
+.simple-list.compact .simple-text strong { font-size: .92rem; }
+.simple-list.compact .simple-text span { font-size: .88rem; }
+.simple-list.compact .simple-text span::before { content: "· "; }
+.simple-list.compact .role-dates { font-size: .88rem; white-space: nowrap; }
+#competitive-golf .golf-group { margin: 6px 0 2px 2px; font-size: .9rem; }
+.simple-list.compact .simple-text { flex-direction: row; }
+.simple-list.compact .simple-text strong, .simple-list.compact .simple-text span { display: inline; margin: 0; }
