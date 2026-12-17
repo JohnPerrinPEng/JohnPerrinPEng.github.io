@@ -128,10 +128,13 @@
       if (r.tags) row.dataset.tags = r.tags;
       const txt = el("div", "simple-text");
       txt.append(el("strong", null, r.name), el("span", null, r.detail));
-      row.append(txt);
+      if (r.url) {
+        const a = el("a", "simple-link"); a.href = r.url; a.target = "_blank"; a.rel = "noopener";
+        a.title = "Results page listing John Perrin"; a.append(txt); row.append(a);
+      } else row.append(txt);
       if (r.dates) row.append(el("span", "role-dates", r.dates));
       if (r.logo) {
-        const lg = el("img", "simple-logo");
+        const lg = el("img", r.logoSize ? "simple-logo " + r.logoSize : "simple-logo");
         lg.src = r.logo; lg.alt = ""; lg.loading = "lazy";
         row.append(lg);
       } else {

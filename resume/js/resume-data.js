@@ -388,9 +388,9 @@ window.RESUME = {
   ],
 
   credentials: [
-    { name: "Engineers & Geoscientists British Columbia", detail: "Professional Engineer", dates: "2025 to Present", logo: "img/logoEGBC.png" },
-    { name: "Association of Professional Engineers and Geoscientists of Alberta", detail: "Professional Engineer, Life Member", dates: "2007 to Present", logo: "img/logoAPEGA.png" },
-    { name: "Professional Engineers Ontario", detail: "Professional Engineer", dates: "2000 to Present", logo: "img/logoPEO.png" },
+    { name: "Engineers & Geoscientists British Columbia", detail: "Professional Engineer", dates: "2025 to Present", logo: "img/logoEGBCMark.png", logoSize: "lg" },
+    { name: "Association of Professional Engineers and Geoscientists of Alberta", detail: "Professional Engineer, Life Member", dates: "2007 to Present", logo: "img/logoAPEGAMark.png", logoSize: "lg" },
+    { name: "Professional Engineers Ontario", detail: "Professional Engineer", dates: "2000 to Present", logo: "img/logoPEOMark.png", logoSize: "lg" },
     { name: "University of Alberta", detail: "Bachelor of Science, Mechanical Engineering", dates: "1997", logo: "img/logoUniversityOfAlbertaEngineeringTranparent.png" },
     { name: "Acadia University", detail: "Certificate of Applied Science, Engineering", dates: "1993", logo: "img/logoAcadiaUniversityEngineeringTranparent.png" }
   ],
@@ -415,12 +415,12 @@ window.RESUME = {
   competitiveGolf: [
     { group: "Vancouver Golf Tour", rows: [
       { name: "RCC Amateur Invitational", detail: "Richmond Country Club", dates: "Sep 2025" },
-      { name: "Odlum Brown Vancouver Open", detail: "McCleery, Langara and Fraserview", dates: "Aug 2025" },
-      { name: "Meadow Gardens Open", detail: "Meadow Gardens Golf Club", dates: "Jul 2025" },
-      { name: "UGC Amateur Championship", detail: "University Golf Club", dates: "Jun 2025" }
+      { name: "Odlum Brown Vancouver Open", detail: "McCleery, Langara and Fraserview", dates: "Aug 2025", url: "https://www.golfgenius.com/v2tournaments/4287364?called_from=widgets%2Ftournament_results&player_stats_for_portal=true&round_index=3" },
+      { name: "Meadow Gardens Open", detail: "Meadow Gardens Golf Club", dates: "Jul 2025", url: "https://www.golfgenius.com/v2tournaments/4220643?called_from=widgets%2Ftournament_results&player_stats_for_portal=true&round_index=2" },
+      { name: "UGC Amateur Championship", detail: "University Golf Club", dates: "Jun 2025", url: "https://www.golfgenius.com/v2tournaments/4189589?called_from=widgets%2Ftournament_results&player_stats_for_portal=true&round_index=1" }
     ] },
     { group: "Alberta Golf", rows: [
-      { name: "Alberta Men's Mid-Master Championship", detail: "The Canal at Delacour Golf Club", dates: "Sep 2021" },
+      { name: "Alberta Men's Mid-Master Championship", detail: "The Canal at Delacour Golf Club", dates: "Sep 2021", url: "https://www.golfgenius.com/pages/7201800740824729707" },
       { name: "Alberta Open Qualifier", detail: "Coloniale Golf Club", dates: "Jun 2020" },
       { name: "Alberta Open Qualifier", detail: "Serenity Golf Club", dates: "Jun 2020" },
       { name: "Alberta Open Championship", detail: "Trestle Creek Golf Resort", dates: "Jun 2019" },
@@ -485,17 +485,17 @@ window.RESUME = {
     { tags: "T", name: "Cased Hole Formation Resistivity Field Tester Training", detail: "Schlumberger · Clamart, France · 40 hours", dates: "2002" },
     { tags: "T", name: "Advanced Production Logging School", detail: "Schlumberger · Kellyville, USA · 80 hours", dates: "2002" },
     { tags: "T", name: "Wireline Logging School (PEPTEC 1)", detail: "Schlumberger · Airdrie · 400 hours", dates: "2000" },
-    { tags: "T", name: "Oilfield Services Induction (OFS 1)", detail: "Schlumberger · Kellyville, USA · 40 hours", dates: "2000" },
+    { tags: "T", name: "Oilfield Services Induction (OFS 1)", detail: "Schlumberger · Kellyville, Oklahoma, USA · 40 hours", dates: "Jul 2000" },
     { tags: "T", name: "Applied Finite Element Method of Analysis", detail: "University of Toronto · 40 hours", dates: "2000" },
     { tags: "T", name: "Quality Assurance Qualification Training", detail: "AECL · Mississauga · 16 hours", dates: "1999" },
     { tags: "T", name: "Group 3 Radiation Protection", detail: "AECL Radiation Protection Branch · Mississauga · 24 hours", dates: "1999" },
   ],
 
   memberships: [
-    { name: "Society of Petroleum Engineers", detail: "Member", dates: "2000 to 2002, 2007 to 2019" },
-    { name: "Society of Petrophysicists and Well Log Analysts", detail: "Member", dates: "2005 to 2011" },
+    { name: "Society of Petroleum Engineers", detail: "Member", dates: "2000 to 2002, 2007 to 2019", logo: "img/logoSPE.png" },
+    { name: "Society of Petrophysicists and Well Log Analysts", detail: "Member", dates: "2005 to 2011", logo: "img/logoSPWLA.png" },
     { name: "Canadian Well Logging Society", detail: "Member", dates: "2004 to 2011" },
-    { name: "American Society of Mechanical Engineers", detail: "Associate Member", dates: "2000 to 2011" }
+    { name: "American Society of Mechanical Engineers", detail: "Associate Member", dates: "2000 to 2011", logo: "img/logoASME.png" }
   ],
 
   languages: [
@@ -505,7 +505,7 @@ window.RESUME = {
   ],
 
   awards: [
-    { name: "Pathfinder Award", detail: "Scouts Canada and the Governor General of Canada" },
+    { name: "Pathfinder Award", detail: "Scouts Canada and the Governor General of Canada", logo: "img/logoScoutsCanada.png" },
     { name: "Man of the Year", detail: "Canadian Progress Club – Calgary Downtown", logo: "img/logoCanadianProgressClub.png" }
   ]
 };

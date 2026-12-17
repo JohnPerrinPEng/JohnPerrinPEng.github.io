@@ -231,3 +231,11 @@ a:hover { text-decoration: underline; }
 #competitive-golf .golf-group { margin: 6px 0 2px 2px; font-size: .9rem; }
 .simple-list.compact .simple-text { flex-direction: row; }
 .simple-list.compact .simple-text strong, .simple-list.compact .simple-text span { display: inline; margin: 0; }
+.simple-logo.lg { width: 70px; max-height: 56px; }
+.simple-link { flex: 1; min-width: 0; display: flex; color: inherit; text-decoration: none; }
+.simple-link:hover strong, .simple-link:focus strong { text-decoration: underline; }
+.simple-link .simple-text strong::after { content: " \2197"; font-weight: 400; font-size: .8em; color: var(--accent-dark); }
+@media print { .simple-link .simple-text strong::after { content: ""; } }
+.role-head { gap: 2px 8px; }
+.role-title { flex: 0 1 auto; }
+.role-place::before { content: "· "; }
