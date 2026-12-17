@@ -462,7 +462,7 @@ window.RESUME = {
     { tags: "T", name: "Gravity and Magnetic Geophysical Methods", detail: "Henry Lyatsky · Calgary · 8 hours", dates: "", range: "2012 to 2015", rangeSource: "LinkedIn: associated with Enerplus" },
     { tags: "T", name: "Practical Water Analysis Interpretation", detail: "Opus Petroleum Engineering · Calgary · 16 hours", dates: "", range: "2012 to 2015", rangeSource: "LinkedIn: associated with Enerplus" },
     { tags: "T", name: "Structural Geology (self study)", detail: "Cambridge University, based on Haakon Fossen's textbook · Online · 80 hours", dates: "", range: "2012 to 2015", rangeSource: "LinkedIn: associated with Enerplus" },
-    { tags: "B", name: "Advanced Business Development Skills Workshop", detail: "Gary Waldron and Associates · Calgary · 16 hours", dates: "", range: "2010 to 2012", rangeSource: "LinkedIn: associated with Calmena" },
+    { tags: "B", name: "Advanced Business Development Skills Workshop", detail: "Gary Waldron and Associates · Calgary · 16 hours", dates: "2012", range: "2010 to 2012", rangeSource: "LinkedIn: associated with Calmena" },
     { tags: "B", name: "New Business Development Skills Program", detail: "Gary Waldron and Associates · Calgary · 16 hours", dates: "2011" },
     { tags: "B", name: "Advanced Selling Skills Program", detail: "Gary Waldron and Associates · 32 hours", dates: "2011" },
     { tags: "T", name: "SPE Well Completions and Workover Design", detail: "RPS Energy · Calgary · 40 hours", dates: "2010" },
