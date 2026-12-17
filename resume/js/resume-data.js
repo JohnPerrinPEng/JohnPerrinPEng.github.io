@@ -47,7 +47,7 @@ window.RESUME = {
     {
       company: "RLCore Technologies", location: "Canada", logo: "img/logoRLCore.svg", url: "https://rlcore.ai",
       dates: "2026 to Present",
-      summary: "Lead customer programs that take RLTune, RLCore's AI control software, from pilot to subscription in live industrial plants.",
+      summary: "Lead customer programs that take industrial AI control software from pilot to paid subscription in live plants.",
       achievements: [
         "Stood up an agentic Project Management Office in seven weeks, giving the CEO a single portfolio view and a governance rhythm.",
         "Created the subscription billing structure, wrote complex proposals built around each customer's needs, and converted pilots to subscriptions on that basis.",
@@ -74,7 +74,7 @@ window.RESUME = {
     {
       company: "Weir", location: "Vancouver", logo: "img/logoWeir.png", url: "https://www.motionmetrics.com",
       dates: "2024 to 2025",
-      summary: "Led all operations for the Motion Metrics division, which uses AI and computer vision to improve mine safety and energy efficiency, through its integration into a large public company.",
+      summary: "Led all operations for an AI and computer-vision mining business through its integration into a large public company.",
       achievements: [
         "Raised Earned Hour per Paid Hour in device manufacturing by 6.5%.",
         "Achieved zero Lost Time Injuries across the division while re-establishing the global Safety, Health & Environment program."
@@ -94,7 +94,7 @@ window.RESUME = {
     {
       company: "Proudfoot", location: "North America", logo: "img/logoProudfoot.png", url: "https://www.proudfoot.com",
       dates: "2022 to 2024",
-      summary: "Worked side by side with client leaders and front-line teams to assess, design, implement and accelerate operational transformation with measurable bottom-line impact in mining, metals, aviation, logistics and construction.",
+      summary: "Worked as a management consultant beside client leaders and front-line teams to deliver operational transformation with measurable bottom-line results.",
       achievements: [
         "Identified USD 8.3M of benefits against a USD 54.9M maintenance budget at a US gold mine.",
         "Led a national airline's maintenance transformation: wrench-time +5% and Aircraft-on-Ground events −15%.",
@@ -117,7 +117,7 @@ window.RESUME = {
     {
       company: "Emerson – Zedi Cloud SCADA", location: "Calgary", logo: "img/logoEmersonTransparent.png", url: "https://www.emerson.com",
       dates: "2019 to 2021",
-      summary: "Rose from team lead to director in Zedi's Cloud SCADA / IoT SaaS business, first turning around automation engineering delivery and then building Emerson's international business development channel for Zedi.",
+      summary: "Rose from team lead to director in an IoT SaaS business, fixing automation engineering delivery and then building its international sales channel.",
       achievements: [
         "Grew the named pursuit funnel 6x in 12 months, to an estimated USD 25M of total contract value.",
         "Delivered across-the-board KPI gains in automation engineering sales, implementation and support through a \"Perfect Execution\" program.",
@@ -162,7 +162,7 @@ window.RESUME = {
     {
       company: "Weatherford (now AGAT - Energy, Resources & Renewables)", location: "Calgary", logo: "img/logoWeatherfordTransparent.png", url: "https://agatlabs.com/industries/energy-resources-renewables/",
       dates: "2017 to 2018",
-      summary: "Recruited to turn around a technically strong but loss-making 50-person laboratory and subsurface consulting business (geoscience, fluid PVT and special core analysis). Reset the culture around accountability, rebuilt revenue and cost discipline on oilfield service fundamentals, and opened a new client-funded line of work to return the business to profitability.",
+      summary: "Recruited to turn around a loss-making 50-person laboratory and consulting business and return it to profitability.",
       achievements: [
         "Doubled monthly revenue in 14 months and returned the product line to positive monthly EBITDA through revenue growth and variable-cost control.",
         "Created and led a 10-company, $3M Lean Gas Cycling joint industry R&D project funded by producers, who also supplied proprietary samples.",
@@ -185,7 +185,7 @@ window.RESUME = {
     {
       company: "Enerplus Corporation", location: "Calgary", logo: "img/logoEnerplusTranparent.png",
       dates: "2012 to 2015",
-      summary: "Recruited by the Chief Geoscientist to expand the rigorous use of petrophysics across the company, as hands-on analyst, technical reviewer and internal teacher.",
+      summary: "Recruited by the Chief Geoscientist to raise the standard of petrophysics across the company as analyst, reviewer and teacher.",
       achievements: [
         "Changed the development plan for the Elm Coulee (Bakken) field by identifying a dual natural fracture system from wireline imaging, core and geophysics.",
         "Led the company-wide conversion from Interactive Petrophysics to Techlog analysis software."
@@ -205,7 +205,7 @@ window.RESUME = {
     {
       company: "Calmena Energy Services", location: "Calgary", logo: "img/logoCalmenaTransparent.png",
       dates: "2010 to 2012",
-      summary: "Introduced an innovative microseismic fracture monitoring service to the Canadian market for an ambitious oilfield services start-up, showing producers how monitoring their hydraulic fractures could improve horizontal completions. Also grew the company's wireline and horizontal completion technology business, working closely with clients to shape fit-for-purpose methods.",
+      summary: "Brought microseismic fracture monitoring to Canadian producers for an oilfield services start-up, and grew its wireline and completions business.",
       achievements: [
         "Prospected, won and delivered about $4M of microseismic monitoring projects in Western Canada with local operations and technical partner APEX Hi-Point.",
         "Found, won and retained new clients by building their confidence in the company's technical and operational capability."
@@ -222,7 +222,7 @@ window.RESUME = {
     {
       company: "Tendeka (Sensornet)", location: "Calgary", logo: "img/logoTendekaTransparent.png",
       dates: "2008 to 2010",
-      summary: "Recruited to lead Sensornet's distributed fibre-optic sensing business in the Americas, then promoted to Regional Manager Canada, representing the Tendeka group after Kenda Capital (which evolved from Shell Technology Ventures Fund 1) combined Sensornet, Swellfix and WellTechnology.",
+      summary: "Took a new technology to market, leading distributed fibre-optic sensing in the Americas before being promoted to Strategic Relationships Manager and Regional Manager Canada.",
       achievements: [
         "Tripled Sensornet's annual revenue in the Americas, taking a consistently EBITDA-negative business to cash-flow positive.",
         "Identified a high-temperature gap in the fibre-optic DTS product line and directed four companies in developing a new sensing package for Cyclic Steam Stimulation; won and delivered the CNRL tender at strong gross margin and opened talks with three more operators.",
@@ -230,7 +230,7 @@ window.RESUME = {
       ],
       roles: [
         {
-          title: "Regional Manager Canada and Strategic Relationship Manager", dates: "2009 to 2010",
+          title: "Strategic Relationships Manager and Regional Manager Canada", dates: "2009 to 2010",
           details: [
             { tags: "B", text: "Wrote and delivered the annual regional business plan, covering sales, marketing, operations, technical requirements and new products." },
             { tags: "B", text: "Contributed to Tendeka's expansion into South America, presenting new well construction and monitoring technologies to clients including YPF, Ecopetrol and Pemex, in Spanish." },
@@ -252,7 +252,7 @@ window.RESUME = {
     {
       company: "ConocoPhillips", location: "Calgary", logo: "img/logoConocoPhillipsTranparent.png",
       dates: "2007 to 2008",
-      summary: "Recruited into ConocoPhillips Canada's Exploration Technical Excellence group as an internal petrophysics consultant, giving asset and resource assessment teams the analysis behind their drilling, completion and land decisions, with a focus on unconventional gas.",
+      summary: "Crossed to the oil and gas operating company side as an internal petrophysics consultant, giving asset teams the analysis behind their drilling, completion and land decisions.",
       achievements: [
         "Provided the petrophysical resource assessment, built from about 1,700 well-log sets and core from 95 to 100 wells, behind a $56M Montney land purchase in 2007."
       ],
@@ -268,7 +268,7 @@ window.RESUME = {
     {
       company: "Schlumberger", location: "International Locations", logo: "img/logoSchlumbergerTranparent.png",
       dates: "2000 to 2006",
-      summary: "Progressed from wireline field engineer trainee to General Field Engineer and Engineer in Charge across Saudi Arabia, Kuwait, the UAE and Oman, then moved to Calgary to run major wireline sales accounts and Canadian field engineer recruiting.",
+      summary: "Moved into oilfield services as a wireline field engineer in the Middle East, rose to Engineer in Charge, then ran major sales accounts and field engineer recruiting in Calgary.",
       achievements: [
         "As Engineer in Charge for TOTAL's Abu Al Bukhoosh field, ran sales, rig and rigless wireline operations, logistics and service quality reviews with TOTAL's executive team.",
         "As Wireline Sales Engineer, took a major client from the 75% contractual minimum to 100% market share while raising prices 15%.",
@@ -344,7 +344,7 @@ window.RESUME = {
     {
       company: "Atomic Energy of Canada Ltd.", location: "International Locations", logo: "img/logoAECL-Stacked-BlueTranparent.png",
       dates: "1996 to 2000",
-      summary: "Began as an intern at Chalk River Laboratories, then joined Reactor Services to research, build, inspect and repair CANDU nuclear fuel channel components in Canada and Romania.",
+      summary: "Started in nuclear engineering at Chalk River, then joined Reactor Services to install, inspect and repair CANDU fuel channel components in Canada and Romania.",
       achievements: [
         "Set a world record, at the time, for CANDU 6 fuel channel component installation at Cernavoda Unit 2, Romania.",
         "Designed, fabricated, bench-tested and shipped an emergency fuel channel end-cap sealing assembly in 10 days."
